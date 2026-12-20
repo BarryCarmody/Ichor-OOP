@@ -1,0 +1,2 @@
+# Ichor OOP
+Replement the board game [Ichor](https://s3.amazonaws.com/geekdo-files.com/bgg403917?response-content-disposition=inline%3B%20filename%3D%22Ichor_Rules-compressed.pdf%22&response-content-type=application%2Fpdf&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIASRSNYN2BU2SPAZNG%2F20261220%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261220T213145Z&X-Amz-SignedHeaders=host&X-Amz-Expires=120&X-Amz-Signature=f5ffac9cf0edbfe18fd6cbbce63bf575a061cb090bd0fe50f5c1b02005d8fd41) in python.
